@@ -17,7 +17,7 @@ import (
 
 var (
 	_      Usecase = (*UsecaseImpl)(nil)
-	tracer         = otel.Tracer("github.com/CyberAgentHack/server-performance-tuning-2026-12/pkg/usecase")
+	tracer         = otel.Tracer("github.com/toshiki31/server-performance-tuning-2026-12/pkg/usecase")
 )
 
 type Usecase interface {
