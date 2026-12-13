@@ -14,7 +14,7 @@ import (
 	"github.com/CyberAgentHack/server-performance-tuning-2026-12/pkg/errcode"
 )
 
-var tracer = otel.Tracer("github.com/CyberAgentHack/server-performance-tuning-2026-12/pkg/db")
+var tracer = otel.Tracer("github.com/toshiki31/server-performance-tuning-2026-12/pkg/db")
 
 type RedisClient interface {
 	Get(ctx context.Context, key string, dst any) (bool, error)
